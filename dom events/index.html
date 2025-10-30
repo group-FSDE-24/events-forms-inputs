@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        button {
+            transition: 1s;
+        }
+
+        body {
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+
+        select {
+            background-color: white;
+            font-size: large;
+            appearance: none;
+            -moz-appearance: none;
+            /* Firefox */
+            -webkit-appearance: none;
+            /* Safari and Chrome */
+            border: none;
+            outline: none;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            width: 200px;
+            border: 2px solid black;
+            padding: 20px;
+            border-radius: 20px;
+        }
+    </style>
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- <button id="open">OPEN</button>
+    <ul id="list"></ul>
+    <input type="text" id="myText">
+    <button id="send">SEND</button>
+    <p id="par"></p>
+
+    <h1>REGISTRATION</h1>
+    <input type="text" id="login">
+    <p id="loginValidation"></p>
+    <input type="password" id="password">
+    <p id="passwordValidation"></p>
+    <input type="email" id="email">
+    <p id="emailValidation"></p>
+    <input type="tel" id="tel">
+    <p id="telValidation"></p> -->
+    <input type="text" value="fsdfsddsf">
+    <ul id="productsList"></ul>
+    <button id="deleteAll">DELETE ALL</button>
+
+    <label> JS <input type="radio" name="languages" class="radio-select" checked="true" value="salam"></label>
+    <label> C# <input type="radio" name="languages" class="radio-select" value="salam"></label>
+    <label>JAVA<input type="radio" name="languages" class="radio-select" value="salam"></label>
+
+    <input type="range" step="5" id="ra" value="20">
+    <input type="color" id="c">
+    <input type="date" id="d">
+
+    <select id="depart">
+        <option value="IT">IT</option>
+        <option value="DESIGN">DESIGN</option>
+        <option value="MARKETING">MARKETING</option>
+    </select>
+    <h2>REGISTRATION</h2>
+    <form>
+        <label for="login">Nickname</label>
+        <input pattern="^[A-Za-z]{3}" title="WRONG NICK FORMAT" type="text" id="login" name="login" placeholder="dgdfgg" readonly required>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <textarea name="" id=""></textarea>
+        <button disabled>REGISTRATION</button>
+    </form>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
